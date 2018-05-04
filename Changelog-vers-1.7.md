@@ -1,0 +1,1 @@
+clarifications diverses, mise à jour des références vers les ouvrages v3.1 et petites modifications dans le combat naval et les caracs d'armures.
